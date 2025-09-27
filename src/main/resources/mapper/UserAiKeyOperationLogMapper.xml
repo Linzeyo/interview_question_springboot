@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="uno.linze.interview_question.mapper.UserAiKeyOperationLogMapper">
+
+    <resultMap id="BaseResultMap" type="uno.linze.interview_question.domain.UserAiKeyOperationLog">
+            <id property="id" column="id" />
+            <result property="userId" column="user_id" />
+            <result property="aiKeyId" column="ai_key_id" />
+            <result property="operationType" column="operation_type" />
+            <result property="operationTime" column="operation_time" />
+            <result property="operationIp" column="operation_ip" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,user_id,ai_key_id,operation_type,operation_time,operation_ip
+    </sql>
+</mapper>

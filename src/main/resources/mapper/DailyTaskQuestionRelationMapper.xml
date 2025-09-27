@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="uno.linze.interview_question.mapper.DailyTaskQuestionRelationMapper">
+
+    <resultMap id="BaseResultMap" type="uno.linze.interview_question.domain.DailyTaskQuestionRelation">
+            <id property="id" column="id" />
+            <result property="dailyTaskId" column="daily_task_id" />
+            <result property="questionId" column="question_id" />
+            <result property="questionOrder" column="question_order" />
+            <result property="isCompleted" column="is_completed" />
+            <result property="completedTime" column="completed_time" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,daily_task_id,question_id,question_order,is_completed,completed_time
+    </sql>
+</mapper>

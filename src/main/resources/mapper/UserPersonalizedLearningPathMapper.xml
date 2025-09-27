@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="uno.linze.interview_question.mapper.UserPersonalizedLearningPathMapper">
+
+    <resultMap id="BaseResultMap" type="uno.linze.interview_question.domain.UserPersonalizedLearningPath">
+            <id property="id" column="id" />
+            <result property="userId" column="user_id" />
+            <result property="pathName" column="path_name" />
+            <result property="targetPosition" column="target_position" />
+            <result property="startDate" column="start_date" />
+            <result property="endDate" column="end_date" />
+            <result property="totalQuestionCount" column="total_question_count" />
+            <result property="completedQuestionCount" column="completed_question_count" />
+            <result property="pathStatus" column="path_status" />
+            <result property="weaknessReportId" column="weakness_report_id" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,user_id,path_name,target_position,start_date,end_date,
+        total_question_count,completed_question_count,path_status,weakness_report_id
+    </sql>
+</mapper>

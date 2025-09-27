@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="uno.linze.interview_question.mapper.UserQuestionAnswerRecordMapper">
+
+    <resultMap id="BaseResultMap" type="uno.linze.interview_question.domain.UserQuestionAnswerRecord">
+            <id property="id" column="id" />
+            <result property="userId" column="user_id" />
+            <result property="questionId" column="question_id" />
+            <result property="userAnswerContent" column="user_answer_content" />
+            <result property="answerScore" column="answer_score" />
+            <result property="isCorrect" column="is_correct" />
+            <result property="answerTime" column="answer_time" />
+            <result property="spendTime" column="spend_time" />
+            <result property="errorAnalysis" column="error_analysis" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,user_id,question_id,user_answer_content,answer_score,is_correct,
+        answer_time,spend_time,error_analysis
+    </sql>
+</mapper>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="uno.linze.interview_question.mapper.UserWeaknessTagRelationMapper">
+
+    <resultMap id="BaseResultMap" type="uno.linze.interview_question.domain.UserWeaknessTagRelation">
+            <id property="id" column="id" />
+            <result property="weaknessReportId" column="weakness_report_id" />
+            <result property="tagId" column="tag_id" />
+            <result property="weaknessLevel" column="weakness_level" />
+            <result property="reason" column="reason" />
+            <result property="suggestedQuestionCount" column="suggested_question_count" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,weakness_report_id,tag_id,weakness_level,reason,suggested_question_count
+    </sql>
+</mapper>

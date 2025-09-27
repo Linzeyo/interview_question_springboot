@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="uno.linze.interview_question.mapper.LearningPathDailyTaskMapper">
+
+    <resultMap id="BaseResultMap" type="uno.linze.interview_question.domain.LearningPathDailyTask">
+            <id property="id" column="id" />
+            <result property="learningPathId" column="learning_path_id" />
+            <result property="taskDate" column="task_date" />
+            <result property="taskTitle" column="task_title" />
+            <result property="taskDesc" column="task_desc" />
+            <result property="plannedQuestionCount" column="planned_question_count" />
+            <result property="completedQuestionCount" column="completed_question_count" />
+            <result property="taskStatus" column="task_status" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,learning_path_id,task_date,task_title,task_desc,planned_question_count,
+        completed_question_count,task_status
+    </sql>
+</mapper>
